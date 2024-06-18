@@ -1,14 +1,17 @@
-import { useEffect, useState } from 'react';
+import { useState, useEffect } from 'react';
 
-const useTheme = (initialTheme) => {
+const useTheme = (initialTheme = 'light') => {
     const [theme, setTheme] = useState(initialTheme);
 
-    const handleChange = () => setTheme((curr)=>(curr === "light" ? "dark" : "light"));
-
     useEffect(() => {
-        document.body.setAttribute('data-theme', theme);
+        document.documentElement.setAttribute('data-theme', theme);
     }, [theme]);
 
+    const handleChange = (newTheme) => {
+        setTheme(newTheme);
+    };
+
     return [theme, handleChange];
-};
+}
+
 export default useTheme;

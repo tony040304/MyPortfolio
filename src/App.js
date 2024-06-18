@@ -1,11 +1,10 @@
-
 import './App.css';
-import Welcome from './Components/Welcome';
+import AppRouter from './Router/AppRouter';
 
 function App() {
   return (
     <div className="App">
-      <Welcome/>
+      <AppRouter/>
     </div>
   );
 }

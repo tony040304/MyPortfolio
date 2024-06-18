@@ -1,6 +1,13 @@
 @import url('./Style/Var.css');
 body {
-  margin: 0;
   background-image: var(--background-image);
+  color: var(--text-primary);
+}
+
+h1, h3, p, li, .lih3, .MyInfo {
+  color: var(--text-primary) !important;
+}
+
+label {
   color: var(--text-primary);
 }

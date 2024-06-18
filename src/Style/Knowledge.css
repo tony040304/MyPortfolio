@@ -1,0 +1,26 @@
+.knowledge {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    padding-top: 4%;
+  }
+  
+  .knowledgeCard {
+    background-color: rgba(240, 248, 255, 0.237);
+    width: 20%; 
+    height: 20%;
+    padding: 2%; 
+    margin: 10px;
+    margin-inline-end: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+  }
+  .icon {
+    width: 100px;
+    height: 106px;
+  }
+  

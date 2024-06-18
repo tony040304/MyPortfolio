@@ -1,0 +1,43 @@
+.Welcome {
+    padding-left: 3%;
+    padding-top: 3%;
+}
+
+.WelcomeCard {
+    width: 35%;
+    border-radius: 10px;
+}
+
+h1 {
+    font-weight: 300;
+    font-size: 4em;
+    letter-spacing: 0.05em;
+    font-family: 'Lexend', sans-serif;
+    margin-bottom: 2px;
+    white-space: nowrap;
+}
+
+h3 {
+    letter-spacing: 0.03em;
+    margin-top: 2px;
+    margin-bottom: 0; 
+    cursor: pointer;
+}
+
+.Data {
+    padding-top: 5%;
+}
+
+ul {
+    padding-left: 10px;
+}
+
+p {
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+.columnContainer {
+    padding-left: 90%;
+    display: flex;
+    flex-direction: column;
+}
