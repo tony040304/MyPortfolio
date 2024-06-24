@@ -12,8 +12,8 @@ const NavBar2 = () => {
   return (
     <div>
         <NavBar/>
-        <div className='back'>
-            <TbArrowBackUp onClick={GoBack} />
+        <div className='blackWhite'>
+        <span className="slider"><TbArrowBackUp onClick={GoBack} /></span>
         </div>
     </div>
   )

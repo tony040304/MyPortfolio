@@ -37,7 +37,12 @@ p {
     margin-bottom: 5px;
 }
 .columnContainer {
-    padding-left: 90%;
+    padding-left: 88%;
     display: flex;
     flex-direction: column;
+}
+.MyInfo{
+    margin-top: 40%;
+    font-size: x-large;
+    pointer-events: none;
 }
