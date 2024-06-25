@@ -1,5 +1,5 @@
 :root {
-    --background-image: url('../IMG/WhiteWalpaper.png');
+    --background-image: linear-gradient(to right, #d4c5f0, #a292e2, #426ce2, #3f8cea);;
     --text-primary: #000000;
     --text-secondary: #4e4e4e;
     --accent: #dfb017;

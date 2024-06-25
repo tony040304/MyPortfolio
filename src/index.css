@@ -1,4 +1,5 @@
 @import url('./Style/Var.css');
+
 body {
   background-image: var(--background-image);
   color: var(--text-primary);
@@ -11,3 +12,5 @@ h1, h3, p, li, span, .icon{
 label {
   color: var(--text-primary);
 }
+
+

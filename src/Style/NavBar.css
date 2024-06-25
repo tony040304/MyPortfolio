@@ -12,8 +12,6 @@
     flex-direction: row;
     align-items: stretch;
     gap: 10px;
-    margin-left: 20px;
-    padding-left: 97%;
     writing-mode: vertical-lr;
 }
 
