@@ -38,20 +38,30 @@ const Contact = () => {
 
   return (
     <div>
-      <NavBar2/>
-        <div className='Contact'>
-                <h3 className='h3'>My Mail</h3>
-                <SiGmail onClick={copyToClipboard} className='icon'/>
+      <NavBar2 />
+      <div className='Contact'>
+        <div className='divh3'>
+          <h3 className='h3'>My Mail</h3>
         </div>
-        <div className='Contact'>
-                <h3 className='h3'>My linkedin</h3>
-                <a href="https://www.linkedin.com/in/antonio-torralba-6459692a5/" target='blank'><FaLinkedin className='icon'/></a>
+        <SiGmail onClick={copyToClipboard} className='icon' />
+      </div>
+      <div className='Contact'>
+        <div className='divh3'>
+          <h3 className='h3'>My Linkedin</h3>
         </div>
-        <div className='Contact'>
-                <h3 className='h3'>My WhatsApp</h3>
-                <a href="https://wa.me/5403416465444" target='blank'><BsWhatsapp className='icon'/></a>
+        <a href="https://www.linkedin.com/in/antonio-torralba-6459692a5/" target='blank'>
+          <FaLinkedin className='icon' />
+        </a>
+      </div>
+      <div className='Contact'>
+        <div className='divh3'>
+          <h3 className='h3'>My WhatsApp</h3>
         </div>
-        <ToastContainer/>
+        <a href="https://wa.me/5403416465444" target='blank'>
+          <BsWhatsapp className='icon' />
+        </a>
+      </div>
+      <ToastContainer />
     </div>
   )
 }

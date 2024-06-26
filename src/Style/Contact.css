@@ -9,8 +9,16 @@
     border-radius: 10px;
     justify-items: center;
     display: grid;
+    justify-content: space-around;
 }
+.divh3 {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  
 
+  
 .icon{
     width: 50px;
     cursor: pointer;
@@ -22,3 +30,45 @@ a{
 .h3{
     pointer-events: none;
 }
+
+@media (max-width: 1440px) {
+    .Contact{
+        margin-left: 40%;
+        width: 20%;
+    }
+    .h3{
+        width: 10%;
+    }
+  }
+  @media (max-width: 1024px) {
+    .Contact{
+        margin-left: 35%;
+        width: 30%;
+    }
+  }
+  @media (max-width: 768px) {
+    .divh3 h3 {
+      font-size: 1em; 
+      width: 100%;
+    }
+    .Contact{
+        margin-left: 35%;
+        width: 30%;
+    }
+  }
+  @media (max-width: 425px) {
+    .Contact{
+        margin-left: 25%;
+        width: 50%;
+    }
+  }
+  @media (max-width: 375px) {
+    .Contact{
+        margin-left: 30%;
+    }
+  }
+  @media (max-width: 320px) {
+    .Contact{
+        margin-left: 25%;
+    }
+  }

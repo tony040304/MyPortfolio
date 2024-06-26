@@ -23,4 +23,31 @@
     width: 100px;
     height: 106px;
   }
-  
+  @media (max-width: 1440px) {
+    .knowledge {
+      margin-left: 10%;
+    }
+  }
+  @media (max-width: 1024px) {
+    .knowledge {
+      margin-left: 15%;
+    }
+  }
+  @media (max-width: 425px) {
+    .knowledge {
+      margin-left: 15%;
+      display: flex;
+      flex-wrap: nowrap;
+      justify-content: space-between;
+    }
+  }
+  @media (max-width: 375px) {
+    .knowledge {
+      margin-left: 8%;
+    }
+  }
+  @media (max-width: 320px) {
+    .knowledge {
+      margin-left: 0.3%;
+    }
+  }
