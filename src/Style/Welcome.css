@@ -6,7 +6,6 @@
 .WelcomeCard {
     width: 100%;
     margin: auto;
-    border-radius: 10px;
     text-align: center;
 }
 
@@ -41,19 +40,16 @@ p {
     margin-bottom: 5px;
 }
 .columnContainer {
-    margin-left: 83%;
-    margin-top: 1%;
-
+    margin-left: 85%;
 }
 .MyInfo{
-    margin-top: 40%;
+    margin-top: 30%;
     font-size: x-large;
     pointer-events: none;
 }
 @media (max-width: 1440px) {
     .columnContainer{
-        padding-left: 65%;
-        padding-right: 5%;
+        margin-left: 65%;
         width: 1039.344px;
     }
     .MyInfo{
@@ -64,26 +60,30 @@ p {
 }
 @media (max-width: 1024px) {
     .columnContainer{
-        margin-left: 15%;
+        margin-left: 33%;
         width: 1100px;
     }
     .MyInfo{
-        margin-top: 20%;
+        margin-top: 38%;
         font-size: x-large;
         pointer-events: none;
     }
     .lih3{
         max-width: 20%;
     }
+    .WelcomeCard{
+        width: 85%;
+        margin-left: 1%;
+    }
 }
 @media (max-width: 768px) {
     .Welcome {
-        padding: 2%;
+        width: 120%;
     }
     .columnContainer {
-        padding-left: 5%;
-        padding-right: 5%;
-        margin-top: 5%;
+        margin-left: 77%;
+        padding-right: 95%;
+        margin-top: 10%;
     }
     .MyInfo {
         margin-top: 10%;
@@ -96,5 +96,48 @@ p {
     .lih3 {
         max-width: 100%;
         text-align: left;
+    }
+}
+@media (max-width: 425px) {
+    .Welcome {
+        width: 100%;
+    }
+    .columnContainer {
+        margin-left: 42%;
+        padding-right: 140%;
+        margin-top: 50%;
+    }
+    .MyInfo {
+        margin-top: 10%;
+        font-size: 1em;
+    }
+    .lih3 {
+        max-width: 100%;
+        text-align: left;
+    }
+    h1 {
+        font-weight: 300;
+        font-size: 2.3em;
+    }
+    .nameAndSwitch{
+        width: 50%;
+    }
+}
+@media (max-width: 375px) {
+    .columnContainer {
+        margin-left: 1%;
+        padding-right: 120%;
+        margin-top: 40%;
+    }
+}
+@media (max-width: 320px) {
+    .columnContainer {
+        margin-left: 1%;
+        padding-right: 150%;
+        margin-top: 40%;
+    }
+    h1 {
+        font-weight: 300;
+        font-size: 2em;
     }
 }

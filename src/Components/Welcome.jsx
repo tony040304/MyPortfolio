@@ -44,7 +44,7 @@ const Welcome = () => {
       </div>
       <div className='columnContainer'>
       <h3 className='MyInfo'>Hi my name is Antonio Torralba.
-      I am 20 years old and I am from Rosario, Argentina.
+      I am 20 year-old and I am from Rosario, Argentina.
       I am studying to be a full-stack programmer at UTN (National Technological University).</h3>
     </div>
     </>
