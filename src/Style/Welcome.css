@@ -40,10 +40,10 @@ p {
     margin-bottom: 5px;
 }
 .columnContainer {
-    margin-left: 85%;
+    margin-left: 80%;
 }
 .MyInfo{
-    margin-top: 30%;
+    margin-top: 5%;
     font-size: x-large;
     pointer-events: none;
 }
