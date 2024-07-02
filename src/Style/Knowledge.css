@@ -49,12 +49,30 @@ element.style {
 
   @media (max-width: 1440px) {
     .knowledge {
-      margin-left: 10%;
+      margin-left: 3%;
+    }
+    .knowledgeCard{
+      width: 150px;
+      height: 120%;
     }
   }
   @media (max-width: 1024px) {
     .knowledge {
-      margin-left: 15%;
+      margin-left: 5%;
+    }
+    .knowledgePair{
+      gap: 10%;
+    }
+  }
+  @media (max-width: 768px) {
+    .knowledge {
+      margin-left: 5%;
+    }
+    .knowledgeCard{
+      width: 100px;
+    }
+    .knowledgePair{
+      gap: 5%;
     }
   }
   @media (max-width: 425px) {
