@@ -1,28 +1,52 @@
+.div {
+  display: flex;
+}
+
 .knowledge {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-    justify-content: center;
-    align-items: center;
-    padding-top: 4%;
-  }
-  
-  .knowledgeCard {
-    background-color: rgba(240, 248, 255, 0.237);
-    width: 20%; 
-    height: 20%;
-    padding: 2%; 
-    margin: 10px;
-    margin-inline-end: 150px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    border-radius: 20px;
-  }
-  .icon {
-    width: 100px;
-    height: 106px;
-  }
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  justify-content: center;
+  padding-top: 4%;
+  margin-left: 15%;
+}
+.knowledge2{
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  justify-content: center;
+  padding-top: 4%;
+  margin-left: 3%;
+}
+.knowledgePair {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+}
+
+.knowledgeCard {
+  background-color: rgba(240, 248, 255, 0.237);
+  width: 300px; 
+  height: 300px;
+  padding: 2%; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+}
+
+.icon {
+  width: 200px;
+  height: 106px;
+  margin-left: 25%;
+}
+.progress-bar{
+width: 100px;
+}
+element.style {
+  width: 100px;
+}
+
   @media (max-width: 1440px) {
     .knowledge {
       margin-left: 10%;
@@ -34,20 +58,49 @@
     }
   }
   @media (max-width: 425px) {
-    .knowledge {
-      margin-left: 15%;
+    .div {
       display: flex;
-      flex-wrap: nowrap;
-      justify-content: space-between;
+      flex-wrap: wrap;
+      flex-direction: column;
+      align-content: flex-start;
     }
+    .knowledge2{
+      align-items: flex-end;
+      margin-top: 10%;
+      margin-left: 0;
+    }
+    .knowledge{
+      margin-left: 5%;
+    }
+    .knowledgeCard {
+      width: 100px; 
+      height: 50%;
+    }
+    .progress-bar{
+      width: 60px;
+      }
+      .icon {
+        margin-left: 10%;
+      }
   }
   @media (max-width: 375px) {
     .knowledge {
-      margin-left: 8%;
+      margin-left: 5%;
+    }
+    .knowledge2 {
+      margin-left: 0;
+      margin-top: 10%;
     }
   }
   @media (max-width: 320px) {
     .knowledge {
-      margin-left: 0.3%;
+      margin-left: 3%;
+    }
+    .knowledge2 {
+      margin-left: 0;
+      margin-top: 10%;
+    }
+    .knowledgePair {
+      gap: 30px;
     }
   }

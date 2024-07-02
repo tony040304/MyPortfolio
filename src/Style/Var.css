@@ -1,5 +1,5 @@
 :root {
-    --background-image: linear-gradient(to right, #d4c5f0,  #9292e2, #6d67ee, #3f8cea, #a292e2, #d4c5f0);
+    --background-image: linear-gradient(to left, #d4c5f0,  #a2a2e4, #9691ec, #6399dc, #9691ec, #b8ade4, #d4c5f0);
     --text-primary: #000000;
     --text-secondary: #4e4e4e;
     --accent: #dfb017;
@@ -16,11 +16,3 @@
     --border: #696969;
     --shadow: 7px 15px 13px -4px #ffffff1b;
   }
-@media (max-width: 425px) {
-  :root{
-    --background-image: url('../IMG/WhiteWalpaper.png');
-  }
-  [data-theme='dark'] {
-    --background-image: url('../IMG/walpaper.png');
-  }
-}

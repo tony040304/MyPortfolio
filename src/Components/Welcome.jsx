@@ -43,10 +43,29 @@ const Welcome = () => {
         </div>
       </div>
       <div className='columnContainer'>
-      <h3 className='MyInfo'>Hi my name is Antonio Torralba.
-      I am 20 year-old and I am from Rosario, Argentina.
-      I am studying to be a full-stack programmer at UTN (National Technological University).</h3>
-    </div>
+      <h3 className='MyInfo'>
+        Hello! My name is Antonio Torralba, a passionate software developer from Rosario, Argentina. I'm looking forward to contributing my skills to innovative projects. Let me tell you a little more about me:
+      </h3>
+      <p>Background:</p>
+      <h3 className='Background'>
+      I am currently pursuing a Technical Degree in Programming at the National technological University (UTN). I'm only 20 years old and have already gained valuable experience and insight into the world of software development. 
+      </h3>
+      <p>Some skills:</p>
+      <ul>
+        <li class="item-container">
+            <span class='skills'>Teamwork:</span> 
+            <h3 class='MySkills'>The team is the most important thing in software development, so is very important to accept councils and be collaborator</h3>
+        </li>
+        <li class="item-container">
+            <span className='skills'>Discipline:</span>
+            <h3 className='MySkills'>Consistency and discipline define my work ethic. I believe continuous progress, even if it's small steps, leads to great success.</h3>
+        </li>
+        <li class="item-container">
+            <span className='skills'>Dealing with Pressure:</span>
+            <h3 className='MySkills'>Tight deadlines and high-pressure situations are part of the software development environment. When I face challenges, I see them as opportunities to grow.</h3>
+        </li>
+      </ul>
+     </div>
     </>
   );
 }
