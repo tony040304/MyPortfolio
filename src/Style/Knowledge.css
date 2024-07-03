@@ -87,11 +87,7 @@ element.style {
       margin-top: 10%;
     }
     .knowledge{
-      margin-left: 10%;
-    }
-    .knowledgeCard {
-      width: 130px; 
-      height: 50%;
+      margin-left: 20%;
     }
     .progress-bar{
       width: 60px;
@@ -102,7 +98,7 @@ element.style {
   }
   @media (max-width: 375px) {
     .knowledge {
-      margin-left: 5%;
+      margin-left: 15%;
     }
     .knowledge2 {
       margin-left: 0;
