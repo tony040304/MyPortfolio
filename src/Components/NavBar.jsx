@@ -6,7 +6,7 @@ import { PiSunDuotone } from "react-icons/pi";
 
 
 const NavBar = () => {
-    const [theme, handleChange] = useTheme('');
+    const [theme, handleChange] = useTheme();
   return (
     <div>
             <div className='blackWhite'>
