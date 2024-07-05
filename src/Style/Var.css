@@ -1,5 +1,5 @@
 :root {
-    --background-image: linear-gradient(to left, #d4c5f0,  #a2a2e4, #9691ec, #6399dc, #9691ec, #b8ade4, #d4c5f0);
+    --background-image: linear-gradient(to left,  #7b7bdeb3, #6761e0a9, #6e68dea0, #8d79dc);
     --text-primary: #000000;
     --text-secondary: #4e4e4e;
     --accent: #dfb017;
@@ -8,7 +8,7 @@
     --shadow: 7px 15px 13px -4px #00000056;
   }
   [data-theme='dark'] {
-    --background-image: linear-gradient(to left, #39193C,  #5D2F3F, #6E3940, #7E4342, #BD6947, #7E4342,  #5D2F3F, #39193C);
+    --background-image: linear-gradient(to left, #241026,  #4d2734, #592e33, #613333, #613332,  #472430, #2a132c);
     --text-primary: aliceblue;
     --text-secondary: #a7a4a4;
     --accent: #6a5acd;
