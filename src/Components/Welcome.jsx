@@ -5,6 +5,7 @@ import { GoChevronRight, GoChevronDown } from "react-icons/go";
 import { useNavigate } from 'react-router-dom';
 import NavBar from './NavBar';
 
+
 const Welcome = () => {
   const navigate = useNavigate('')
   const [isInfoVisible, setIsInfoVisible] = useState(false);
@@ -17,9 +18,6 @@ const Welcome = () => {
     window.open("https://github.com/tony040304", "blank")
   }
 
-  const CV =()=>{
-    window.open("https://online.publuu.com/554782/1247110", "blank")
-  }
 
   const Knowledge =()=>{
     navigate('/knowledge')
@@ -43,7 +41,7 @@ const Welcome = () => {
             <p><DiAtom/></p>
             <li><h3 className='lih3' onClick={()=>GitHub()}>My projects</h3></li>
             <li><h3 className='lih3' onClick={Knowledge}>Knowledge</h3></li>
-            <li><h3 className='lih3' onClick={CV}>Cv</h3></li>
+            <li><h3 className='lih3'><a href="/CV-Antonio-Torralba.pdf" download="CV-Antonio-Torralba.pdf">CV</a></h3></li>
             <li><h3 className='lih3' onClick={Contact}>Contact</h3></li>
           </ul>
         </div>
