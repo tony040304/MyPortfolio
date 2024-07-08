@@ -1,3 +1,4 @@
+@import url("./Var.css");
 .Welcome {
     padding-left: 3%;
     padding-top: 3%;
@@ -37,15 +38,24 @@ p {
     margin-bottom: 5px;
     margin-top: 1%;
 }
+.PopUp{
+    margin: 0.5%;
+    margin-right: 80%;
+    cursor: pointer;
+}
 .columnContainer {
-    width: 100%;
+    width: 80%;
     margin-left: 1%;
     padding-right: 1%;
+    border-radius: 10px;
+    border-color: var(--border);
+    border-style: solid;
+    box-shadow: var(--shadow);
+    padding: 1%;
 }
 .MyInfo{
     letter-spacing: 0em;
     margin-right: 0;
-    margin-top: 8%;
     font-size: large;
 }
 .Background{
