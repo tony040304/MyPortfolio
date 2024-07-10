@@ -17,11 +17,10 @@
     white-space: nowrap;
   }
   
-
-  
 .icon{
     width: 50px;
     cursor: pointer;
+    margin: 0%;
 }
 a{
     color: inherit;
