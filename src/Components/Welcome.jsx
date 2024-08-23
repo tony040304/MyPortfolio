@@ -41,7 +41,7 @@ const Welcome = () => {
             <p><DiAtom/></p>
             <li><h3 className='lih3' onClick={()=>GitHub()}>My projects</h3></li>
             <li><h3 className='lih3' onClick={Knowledge}>Knowledge</h3></li>
-            <li><h3 className='lih3'><a href="/CV-Antonio-Torralba.pdf" download="CV-Antonio-Torralba.pdf">CV</a></h3></li>
+            <li><h3 className='lih3'><a href="/AntonioTorralba-CV.pdf" download="AntonioTorralba-CV.pdf">CV</a></h3></li>
             <li><h3 className='lih3' onClick={Contact}>Contact</h3></li>
           </ul>
         </div>
@@ -57,7 +57,7 @@ const Welcome = () => {
           </h3>
           <p>Background:</p>
           <h3 className='Background'>
-          I am currently pursuing a Technical Degree in Programming at the National technological University (UTN). I'm only 20 years old and have already gained valuable experience and insight into the world of software development. 
+          I have a Technical Degree in Programming at the National technological University (UTN). I'm only 20 years old and have already gained valuable experience and insight into the world of software development. 
           </h3>
           <p>Some skills:</p>
           <ul>
