@@ -41,7 +41,7 @@ const Welcome = () => {
             <p><DiAtom/></p>
             <li><h3 className='lih3' onClick={()=>GitHub()}>My projects</h3></li>
             <li><h3 className='lih3' onClick={Knowledge}>Knowledge</h3></li>
-            <li><h3 className='lih3'><a href="/AntonioTorralba-CV.pdf" download="AntonioTorralba-CV.pdf">CV</a></h3></li>
+            <li><h3 className='lih3'><a href="/Antonio-Torralba-CV.pdf" download="Antonio-Torralba-CV.pdf">CV</a></h3></li>
             <li><h3 className='lih3' onClick={Contact}>Contact</h3></li>
           </ul>
         </div>
