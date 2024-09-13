@@ -1,7 +1,9 @@
 @import url('./Style/Var.css');
 
 body {
-  background-image: var(--background-image);
+  margin: 0;
+  background-color: black;
+  overflow: hidden;
   color: var(--text-primary);
 }
 

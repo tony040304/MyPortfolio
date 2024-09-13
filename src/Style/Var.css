@@ -1,5 +1,5 @@
 :root {
-    --background-image: linear-gradient(to left,  #aeaedeb3, #878bdaa9, #aeaedeb3, #878bdaa9);
+    --background-image: radial-gradient(ellipse at bottom, #D77163, #C09EAF, #B1A8D3, #7B89C8);
     --text-primary: #000000;
     --text-secondary: #4e4e4e;
     --accent-hover: #cea315; 
@@ -7,11 +7,40 @@
     --shadow: 10px 8px 5px  #878bdaa9;
   }
   [data-theme='dark'] {
-    --background-image: linear-gradient(to left, #241026,  #4d2734, #592e33, #613333, #613332,  #472430, #2a132c);
+    --background-image: radial-gradient(ellipse at bottom, #001b44, #000);
     --text-primary: aliceblue;
     --text-secondary: #a7a4a4;
     --accent: #6a5acd;
     --accent-hover: #5b4cbe; 
     --border: #703c42;
-    --shadow: 10px 8px 5px #2a132c;
+    --shadow: 10vw 20vh white,
+    30vw 10vh white,
+    50vw 30vh white,
+    70vw 20vh white,
+    80vw 40vh white,
+    20vw 50vh white,
+    60vw 60vh white,
+    90vw 70vh white,
+    40vw 90vh white,
+    15vw 15vh white,
+    25vw 35vh white,
+    75vw 25vh white,
+    85vw 85vh white;
+    --shadowBefore: 5vw 15vh white,
+    25vw 25vh white,
+    45vw 45vh white,
+    65vw 55vh white,
+    85vw 65vh white,
+    95vw 95vh white,
+    15vw 75vh white,
+    35vw 5vh white;
+    --shadowAfter: 
+    7vw 17vh white,
+    27vw 27vh white,
+    47vw 47vh white,
+    67vw 57vh white,
+    87vw 67vh white,
+    97vw 97vh white,
+    17vw 77vh white,
+    37vw 7vh white;
   }

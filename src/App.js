@@ -3,7 +3,11 @@ import AppRouter from './Router/AppRouter';
 
 function App() {
   return (
-      <AppRouter/>
+    <div class="sky">
+    <div class="stars"></div>
+    <div><AppRouter/></div>
+  </div>
+      
   );
 }
 

@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 
-const useTheme = (initialTheme = 'light') => {
+const useTheme = (initialTheme = 'dark') => {
     const [theme, setTheme] = useState(() => {
         // Obtener el tema almacenado en localStorage
         const savedTheme = localStorage.getItem('theme');
