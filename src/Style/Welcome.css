@@ -50,7 +50,6 @@ p {
     border-radius: 10px;
     border-color: var(--border);
     border-style: solid;
-    box-shadow: var(--shadow);
     padding: 1%;
 }
 .MyInfo{

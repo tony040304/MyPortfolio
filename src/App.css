@@ -1,8 +1,14 @@
 @import url("./Style/Var.css");
+:root{
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  background: var(--background-image-invert);
+}
 body {
     margin: 0;
     background-color: black;
-    overflow: hidden;
+    background-repeat: repeat;
   }
 
   .sky {

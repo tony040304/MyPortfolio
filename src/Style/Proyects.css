@@ -1,0 +1,140 @@
+@import url("./Var.css");
+.containerDad{
+    display: flex;
+    margin-left: 15%;
+}
+.container{ 
+    display: flex;
+    padding: 0;
+    width: 600px;
+    margin-right: 5%;
+    margin-left: 0;
+}
+.card-container{
+    margin-top: 5%;
+    margin-left: 2%;
+}
+.card{
+    background-color: var(--color);
+    width: 18rem;
+}
+.card2{
+    background-color: var(--color);
+    width: 18rem;
+    padding: 1%;
+}
+.card-body2{
+    padding: 15px;
+}
+.card-title{
+    color: var(--text-primary);
+    font-size: x-large;
+}
+.card-text{
+    font-size: large;
+}
+@media (max-width: 1440px) {
+    .containerDad{
+        margin-left: 10%;
+    }
+    .container{
+        margin: 0;
+
+    }
+    .card-container{
+        margin-left: 0;
+        margin-right: 2%;
+    }
+}
+@media (max-width: 1024px) {
+    .containerDad{
+        margin-left: 5%;
+    }
+    .container{
+        margin: 0;
+    }
+    .card-container{
+        margin-left: 0;
+        margin-right: 2%;
+    }
+    .card{
+        width: 14rem;
+        height: 45rem;
+    }
+    .card2{
+        width: 14rem;
+        height: 45rem;
+    }
+    .card-text{
+        font-size: medium;
+    }
+}
+@media (max-width: 768px) {
+    .containerDad{
+        display: block;
+        margin-left: 20%;
+    }
+    .container{
+        width: 467px;
+    }
+    .card-container{
+        margin-bottom: 5%;
+    }
+    .card2{
+        height: 40rem;
+    }
+}
+@media (max-width: 425px) {
+    .containerDad{
+        margin-left: 5%;
+    }
+    .card{
+        width: 12rem;
+        height: 50rem;
+    }
+    .card2{
+        width: 12rem;
+        height: 41rem;
+    }
+}
+@media (max-width: 375px) {
+    .containerDad{
+        margin-left: 3%;
+    }
+    .container{
+        width: 360px;
+    }
+    .card-container{
+        margin-bottom: 2%;
+    }
+    .card-title{
+        font-size: large;
+    }
+    .card-text{
+        font-size: small;
+    }
+    .card{
+        width: 11rem;
+        height: 41rem;
+    }
+    .card2{
+        width: 11rem;
+        height: 33rem;
+    }
+}
+@media (max-width: 375px) {
+    .containerDad{
+        margin-left: 5%;
+    }
+    .container{
+        width: 300px;
+    }
+    .card{
+        width: 9rem;
+        height: 44rem;
+    }
+    .card2{
+        width: 9rem;
+        height: 35rem;
+    }
+}

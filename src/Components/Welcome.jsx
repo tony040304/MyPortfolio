@@ -15,7 +15,7 @@ const Welcome = () => {
   };
 
   const GitHub =()=>{
-    window.open("https://github.com/tony040304", "blank")
+    navigate('/proyects')
   }
 
 
