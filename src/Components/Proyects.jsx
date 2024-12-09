@@ -15,9 +15,8 @@ const Proyects = () => {
                         <img src={FindYourClub} className="card-img-top" alt="..."/>
                         <div className="card-body">
                             <h5 className="card-title">FindYourClub BackEnd</h5>
-                            <p className="card-text">FindYourClub BackEnd es una API web desarrollada con .NET que facilita el registro de jugadores y equipos de ligas regionales en Argentina.
-                                Su principal función es ayudar a los jugadores a encontrar equipos en los que puedan jugar,
-                                y a los equipos a descubrir nuevos jugadores para sumar a su plantel.</p>
+                            <p className="card-text">FindYourClub BackEnd is a web API developed with .NET that facilitates the registration of players and teams from regional leagues in Argentina.
+                                 Its primary purpose is to help players find teams where they can play and to assist teams in discovering new players to join their roster.</p>
                             <a href="https://github.com/tony040304/FindYourClubBkEnd" rel="noreferrer" target='_blank' className="btn btn-info">Ir a GitHub</a>
                         </div>
                     </div>
@@ -27,9 +26,8 @@ const Proyects = () => {
                         <img src={FindYourClub} className="card-img-top" alt="..."/>
                         <div className="card-body">
                             <h5 className="card-title">FindYourClub FrontEnd</h5>
-                            <p className="card-text">FindYourClub FrontEnd es una aplicación web creada con React, que se comunica con el BackEnd de FindYourClub para ofrecer a los jugadores y
-                                equipos de ligas regionales de Argentina la posibilidad de registrarse.
-                                A través de esta plataforma, los jugadores pueden encontrar equipos en los que jugar, y los equipos pueden buscar jugadores para incorporar.</p>
+                            <p className="card-text">FindYourClub FrontEnd is a web application built with React, which communicates with the FindYourClub BackEnd to provide players and teams from regional leagues in Argentina the ability to register.
+                                 Through this platform, players can find teams to play for, and teams can search for players to add to their squad.</p>
                             <a href="https://github.com/tony040304/FindYourClub"  rel="noreferrer" target='_blank' className="btn btn-info">Ir a GitHub</a>
                         </div>
                     </div>
@@ -41,8 +39,8 @@ const Proyects = () => {
                         <img src={Canchitasgol} className="card-img-top" alt="..."/>
                         <div className="card-body2">
                             <h5 className="card-title">CanchitasGol BackEnd</h5>
-                            <p className="card-text">CanchitasGol BackEnd es una Api web desarrollada con .NET que facilita el registro de canchas de futbol y usuarios.
-                                Su función es que los usuarios encuentren canchas disponibles para poder reservarlas y disfrutar de partido con amigos.
+                            <p className="card-text">CanchitasGol BackEnd is a web API developed with .NET that facilitates the registration of soccer fields and users.
+                            Its purpose is to help users find available soccer fields to book and enjoy matches with friends.
                             </p>
                             <a href="https://github.com/tony040304/ProyectoCanchitaPIII" rel="noreferrer" target='_blank' className="btn btn-info">Ir a GitHub</a>
                         </div>
@@ -53,8 +51,8 @@ const Proyects = () => {
                         <img src={Canchitasgol} className="card-img-top" alt="..."/>
                         <div className="card-body2">
                             <h5 className="card-title">CanchitasGol FrontEnd</h5>
-                            <p className="card-text">CanchitasGol FrontEnd es una aplicación web creada con React, que se comunica con una fake Api para recuperar y enviar los datos.
-                            Su función principal es que los usuarios encuentren canchas disponibles para poder reservarlas y disfrutar de partido con amigos. 
+                            <p className="card-text">CanchitasGol FrontEnd is a web application built with React that interacts with a fake API to retrieve and send data.
+                                 Its main function is to help users find available soccer fields to book and enjoy matches with friends.
                             </p>
                             <a href="https://github.com/salinasariel/TUP-LC3TT-G13" rel="noreferrer" target='_blank' className="btn btn-info">Ir a GitHub</a>
                         </div>
