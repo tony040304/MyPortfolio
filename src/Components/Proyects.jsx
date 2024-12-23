@@ -1,6 +1,5 @@
 import React from 'react'
 import NavBar2 from './NavBar2'
-import Canchitasgol from './Img/Canchitasgol.png'
 import '../Style/Proyects.css'
 import FullStackAccordion from './ProjectsAccordions/FullStackAccordion'
 import FrontEndAccordion from './ProjectsAccordions/FrontEndAccordion'
