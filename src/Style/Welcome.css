@@ -1,29 +1,32 @@
 @import url("./Var.css");
 .Welcome {
+    position: relative;
     padding-left: 3%;
     padding-top: 3%;
 }
-
-.WelcomeCard {
-    width: 100%;
-    margin: auto;
-    text-align: center;
+.divNav{
+    display: flex;
+    position: absolute; /* Posiciona relativo al primer contenedor con position: relative */
+    right: 0;
+    top: 100;
+}
+.nameAndSwitch{
+    text-wrap: balance;
 }
 
 h1 {
-    font-weight: 300;
+    text-wrap: balance;
     font-size: 4em;
     letter-spacing: 0.05em;
     font-family: 'Lexend', sans-serif;
     margin-bottom: 2px;
-    white-space: nowrap;
 }
 
-h3 {
+.fullStack {
     letter-spacing: 0.03em;
     margin-top: 2px;
     margin-bottom: 0; 
-    margin-right: 65%;
+    max-width: 30%;
 }
 .lih3{
     max-width: 15%;
@@ -43,25 +46,37 @@ p {
     margin-right: 80%;
     cursor: pointer;
 }
+.centerContainer{
+    display: flex;
+        align-items: center;
+        flex-direction: column;
+}
 .columnContainer {
-    width: 80%;
-    margin-left: 1%;
+    width: 50%;
     padding-right: 1%;
     border-radius: 10px;
     border-color: var(--border);
     border-style: solid;
     padding: 1%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 .MyInfo{
-    letter-spacing: 0em;
+    width: 100%;
     margin-right: 0;
     font-size: large;
+    text-wrap: balance;
+    display: flex;
+    text-align: center;
 }
 .Background{
     letter-spacing: 0em;
     margin: 0;
     font-size: large;
-    margin-left: 0.5%;
+    text-wrap: balance;
+    display: flex;
+    text-align: center;
 }
 .item-container {
     display: flex;
@@ -69,14 +84,7 @@ p {
     flex-wrap: wrap;
     align-items: baseline;
     justify-content: flex-start;
-}
-.skills {
-    margin: 0 10px 0 0;
-    font-size: x-large;
-}
-.MySkills {
-    margin: 0;
-    font-size: large;
+    text-wrap: balance;
 }
 @media (max-width: 1024px) {
     .lih3{
@@ -98,7 +106,7 @@ p {
 }
 @media (max-width: 768px) {
     .Welcome {
-        width: 120%;
+        width: 100%;
     }
     .WelcomeCard {
         width: 90%;
@@ -144,7 +152,27 @@ p {
 }
 @media (max-width: 320px) {
     h1 {
-        font-weight: 300;
-        font-size: 2em;
+        font-size: 2.2em;
+    }
+    .fullStack {
+        max-width: 100%;
+    }
+    p{
+        margin-top: 5%;
+    }
+    .PopUp{
+        margin-top: 15%;
+        width: 50%;
+    }
+    .columnContainer{
+        width: 80%;
+    }
+    .MyInfo{
+        margin-top: 5%;
+        margin-bottom: 0;
+        width: 100%;
+    }
+    .Background{
+        width: 100%;
     }
 }

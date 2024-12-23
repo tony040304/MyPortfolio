@@ -13,8 +13,7 @@ body {
 
   .sky {
     position: relative;
-    width: 100vw;
-    height: 100vh;
+    min-height: 960px;
     background: var(--background-image);
   }
 

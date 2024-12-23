@@ -2,6 +2,7 @@ import React from 'react'
 import { useNavigate } from 'react-router-dom'
 import { TbArrowBackUp } from "react-icons/tb";
 import NavBar from './NavBar';
+import '../Style/NavBar.css'
 
 const NavBar2 = () => {
     const nav = useNavigate('')
@@ -10,7 +11,7 @@ const NavBar2 = () => {
         nav("..", { relative: "path" });
     }
   return (
-    <div>
+    <div className='navbar2'>
         <NavBar/>
         <div className='blackWhite'>
         <span className="slider"><TbArrowBackUp onClick={GoBack} /></span>

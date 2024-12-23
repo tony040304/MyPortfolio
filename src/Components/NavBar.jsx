@@ -8,7 +8,6 @@ import { PiSunDuotone } from "react-icons/pi";
 const NavBar = () => {
     const [theme, handleChange] = useTheme();
   return (
-    <div>
             <div className='blackWhite'>
                 <label className="switch">
                     <span className="slider"><MdDarkMode /></span>
@@ -29,7 +28,6 @@ const NavBar = () => {
                     />
                 </label>
             </div>
-        </div>
     );
 }
 export default NavBar

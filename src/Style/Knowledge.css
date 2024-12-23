@@ -70,11 +70,17 @@ element.style {
     }
   }
   @media (max-width: 768px) {
-    .knowledge {
-      margin-left: 5%;
+    .div{
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      max-width: 100%;
     }
-    .knowledgeCard{
-      width: 130px;
+    .knowledge {
+      margin-left: 0;
+    }
+    .knowledge2 {
+      margin-left: 0;
     }
     .knowledgePair{
       gap: 5%;
@@ -86,13 +92,17 @@ element.style {
       flex-wrap: wrap;
       flex-direction: column;
       align-content: flex-start;
+      max-width: 100%;
     }
-    .knowledge2{
-      align-items: flex-end;
-      margin-top: 10%;
+    .knowledgeCard{
+      max-width: 40%;
     }
     .knowledge{
-      margin-left: 20%;
+      margin-left: 5%;
+    }
+    .knowledge2{
+      margin-top: 5%;
+      margin-left: 5%;
     }
     .progress-bar{
       width: 60px;
@@ -102,29 +112,34 @@ element.style {
       }
   }
   @media (max-width: 375px) {
+    .div{
+      display: flex;
+      max-width: 99%;
+    }
     .knowledge {
-      margin-left: 15%;
+      display: flex;
+      align-items: center;
+      margin-left: 0;
+      max-width: 100%;
     }
     .knowledge2 {
+      display: flex;
+      align-items: center;
       margin-left: 0;
-      margin-top: 10%;
+      max-width: 100%;
     }
     .knowledgeCard {
-      width: 120px; 
+      max-width: 35%; 
+    }
+    .knowledgePair{
+      max-width: 100%;
     }
   }
   @media (max-width: 320px) {
-    .knowledge {
-      margin-left: 3%;
-    }
-    .knowledge2 {
-      margin-left: 0;
+    .knowledge{
       margin-top: 10%;
     }
-    .knowledgePair {
-      gap: 30px;
-    }
     .knowledgeCard {
-      width: 100px; 
+      max-width: 30%;
     }
   }

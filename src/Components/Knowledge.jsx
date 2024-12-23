@@ -14,7 +14,7 @@ import NavBar2 from './NavBar2';
 
 const Knowledge = () => {
     return (
-        <div>
+        <>
           <NavBar2 />
           <div className='div'>
             <div className='knowledge'>
@@ -94,7 +94,7 @@ const Knowledge = () => {
               </div>
             </div>
           </div>
-        </div>
+        </>
       )
       
       

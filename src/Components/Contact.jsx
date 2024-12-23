@@ -37,7 +37,7 @@ const Contact = () => {
 };
 
   return (
-    <div>
+    <div className='contactsContainer'>
       <NavBar2 />
       <div className='Contact'>
         <div className='divh3'>
