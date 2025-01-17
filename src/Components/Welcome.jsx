@@ -61,6 +61,7 @@ const Welcome = () => {
             <h3 className='Background'>
             I have a Technical Degree in Programming at the National technological University (UTN). I'm only 20 years old and have already gained valuable experience and insight into the world of software development. 
             </h3>
+            <a href="https://queresserminoviaa.netlify.app/" target="_blank" rel="noopener noreferrer">Anto?</a>
           </div>
         </div>
       )}
