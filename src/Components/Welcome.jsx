@@ -9,16 +9,21 @@ import NavBar from './NavBar';
 const Welcome = () => {
   const navigate = useNavigate('')
   const [isInfoVisible, setIsInfoVisible] = useState(false);
+  const [isProjectsVisible, setIsProjectsVisible] = useState(false);
 
   const toggleInfo = () => {
     setIsInfoVisible(!isInfoVisible);
   };
 
   const GitHub =()=>{
-    navigate('/proyects')
+    setIsProjectsVisible(!isProjectsVisible);
   }
-
-
+  const Freelance =()=>{
+    navigate('/freelance')
+  }
+  const University =()=>{
+    navigate('/university')
+  }
   const Knowledge =()=>{
     navigate('/knowledge')
   }
@@ -26,6 +31,7 @@ const Welcome = () => {
   const Contact =()=>{
     navigate('/contact')
   }
+
   return (
     <>
       <div className='Welcome'>
@@ -41,7 +47,13 @@ const Welcome = () => {
         <div className='Data'>
           <ul>
             <p><DiAtom/></p>
-            <li><h3 className='lih3' onClick={()=>GitHub()}>My projects</h3></li>
+            <li><h3 className='lih3' onClick={GitHub}>Projects</h3>
+             {isProjectsVisible &&
+              (<ul className='ulProjects'>
+                <li className='liProjects'onClick={University}>University projects</li>
+                <li className='liProjects2' onClick={Freelance}>Freelance project</li>
+            </ul>)
+            }</li>
             <li><h3 className='lih3' onClick={Knowledge}>Knowledge</h3></li>
             <li><h3 className='lih3'><a href="/Antonio-Torralba-CV.pdf" download="Antonio-Torralba-CV.pdf">CV</a></h3></li>
             <li><h3 className='lih3' onClick={Contact}>Contact</h3></li>

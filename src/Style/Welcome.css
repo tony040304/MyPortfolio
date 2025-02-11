@@ -6,7 +6,7 @@
 }
 .divNav{
     display: flex;
-    position: absolute; /* Posiciona relativo al primer contenedor con position: relative */
+    position: absolute;
     right: 0;
     top: 100;
 }
@@ -29,13 +29,13 @@ h1 {
     width: 30%;
 }
 .lih3{
-    max-width: 15%;
+    width: fit-content;
     cursor: pointer;
 }
 ul {
     padding-left: 10px;
+    list-style-type: none
 }
-
 p {
     font-size: 30px;
     margin-bottom: 5px;
@@ -85,6 +85,23 @@ p {
     align-items: baseline;
     justify-content: flex-start;
     text-wrap: balance;
+}
+.ulProjects{
+    width: fit-content;
+}
+.liProjects{
+    margin-bottom: 3px;
+    padding: 2px;
+    cursor: pointer;
+    border: 2px solid var(--text-primary);
+    border-radius: 10px;
+}
+.liProjects2{
+    width: fit-content;
+    padding: 2px;
+    cursor: pointer;
+    border: 2px solid var(--text-primary);
+    border-radius: 10px;
 }
 @media (max-width: 1024px) {
     .lih3{

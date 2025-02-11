@@ -1,5 +1,5 @@
 import React from 'react'
-import '../../Style/Proyects.css'
+import '../../../Style/Projects.css'
 
 const FrontEndAccordion = () => {
   return (

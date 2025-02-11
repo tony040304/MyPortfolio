@@ -1,0 +1,28 @@
+@import url("./Var.css");
+.FreeProjects{
+    padding-top: 5%;
+}
+.FreeLanceContainer{
+    margin: auto;
+    padding: 2%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: var(--color);
+    width: 50%;
+    border-radius: 30px;
+}
+h6{
+    color: var(--text-primary);
+}
+.FreeLanceButton{
+    background-color: rgba(255, 127, 80, 0);
+    border: 2px solid var(--text-primary);
+    border-radius: 10px;
+    color: var(--text-primary);
+    margin-top: 2%;
+}
+.Video{
+    width: 50%;
+    margin-top: 3%;
+}
