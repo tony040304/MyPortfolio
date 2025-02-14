@@ -7,12 +7,7 @@ import NavBar from './NavBar';
 
 const Welcome = () => {
   const navigate = useNavigate('')
-  const [isInfoVisible, setIsInfoVisible] = useState(false);
   const [isProjectsVisible, setIsProjectsVisible] = useState(false);
-
-  const toggleInfo = () => {
-    setIsInfoVisible(!isInfoVisible);
-  };
 
   const handleMouseLeave = () => {
     setTimeout(() => {
