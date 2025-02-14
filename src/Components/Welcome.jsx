@@ -1,7 +1,6 @@
 import React, {useState} from 'react';
 import '../Style/Welcome.css'
 import { DiAtom } from "react-icons/di";
-import { GoChevronRight, GoChevronDown } from "react-icons/go";
 import { useNavigate } from 'react-router-dom';
 import NavBar from './NavBar';
 
