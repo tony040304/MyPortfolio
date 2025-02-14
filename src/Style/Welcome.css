@@ -86,24 +86,48 @@ p {
     justify-content: flex-start;
     text-wrap: balance;
 }
+.Projects{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
 .ulProjects{
-    width: fit-content;
+    position: absolute;
+    background-color: var(--color);
+    margin-left: 6%;
+    width: 9%;
+    height: 20%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    text-wrap: nowrap;
 }
 .liProjects{
-    margin-bottom: 3px;
+    text-wrap: nowrap;
+    width: fit-content;
     padding: 2px;
     cursor: pointer;
-    border: 2px solid var(--text-primary);
-    border-radius: 10px;
+    border-bottom: 2px solid var(--text-primary);
 }
 .liProjects2{
     width: fit-content;
     padding: 2px;
     cursor: pointer;
-    border: 2px solid var(--text-primary);
-    border-radius: 10px;
+    text-wrap: nowrap;
+}
+@media (max-width: 1440px) {
+    .ulProjects{
+        margin-left: 8%;
+        width: 12%;
+    }
 }
 @media (max-width: 1024px) {
+    .ulProjects{
+        margin-left: 10%;
+        width: 15%;
+    }
     .lih3{
         max-width: 20%;
     }
@@ -122,6 +146,10 @@ p {
     }
 }
 @media (max-width: 768px) {
+    .ulProjects{
+        margin-left: 13%;
+        width: 19%;
+    }
     .Welcome {
         width: 100%;
     }
@@ -139,6 +167,12 @@ p {
 }
 
 @media (max-width: 425px) {
+    .ulProjects{
+        margin-left: 22%;
+        width: 35%;
+        display: flex;
+        align-items: flex-start;
+    }
     .Welcome {
         width: 100%;
     }
@@ -165,6 +199,10 @@ p {
     }
 }
 @media (max-width: 375px) {
+    .ulProjects{
+        margin-left: 25%;
+        width: 40%;
+    }
     .fullStack {
         width: 100%;
         margin-top: 3%;
@@ -175,6 +213,10 @@ p {
     }
 }
 @media (max-width: 320px) {
+    .ulProjects{
+        margin-left: 28%;
+        width: 48%;
+    }
     h1 {
         font-size: 2.2em;
     }

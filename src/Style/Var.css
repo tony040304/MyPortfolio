@@ -1,7 +1,9 @@
 :root {
     --background-image: radial-gradient(ellipse at top, #d7a163, #c0b19e, #e6ddc6);
     --background-image-invert: #e6ddc6;
+    --active: #df8723;
     --text-primary: #000000;
+    --text-invert: #e6ddc6;
     --text-secondary: #4e4e4e;
     --color: #cc98922f;
     --accent-hover: #cea315; 
@@ -11,7 +13,9 @@
   [data-theme='dark'] {
     --background-image: radial-gradient(ellipse at top, #001b44, #000);
     --background-image-invert: black;
+    --active: #033a8d;
     --text-primary: aliceblue;
+    --text-invert: black;
     --text-secondary: #a7a4a4;
     --color: rgba(1, 10, 90, 0.644);
     --border: #023583;

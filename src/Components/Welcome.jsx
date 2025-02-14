@@ -15,9 +15,16 @@ const Welcome = () => {
     setIsInfoVisible(!isInfoVisible);
   };
 
-  const GitHub =()=>{
-    setIsProjectsVisible(!isProjectsVisible);
-  }
+  const handleMouseLeave = () => {
+    setTimeout(() => {
+      setIsProjectsVisible(false);
+    }, 200);
+  };
+
+  const handleClic = () => {
+    setIsProjectsVisible(!isProjectsVisible)
+  };
+
   const Freelance =()=>{
     navigate('/freelance')
   }
@@ -47,35 +54,23 @@ const Welcome = () => {
         <div className='Data'>
           <ul>
             <p><DiAtom/></p>
-            <li><h3 className='lih3' onClick={GitHub}>Projects</h3>
-             {isProjectsVisible &&
-              (<ul className='ulProjects'>
-                <li className='liProjects'onClick={University}>University projects</li>
-                <li className='liProjects2' onClick={Freelance}>Freelance project</li>
-            </ul>)
-            }</li>
-            <li><h3 className='lih3' onClick={Knowledge}>Knowledge</h3></li>
+            <div onMouseEnter={()=>setIsProjectsVisible(!isProjectsVisible)} onMouseLeave={()=>handleMouseLeave} onClick={handleClic} style={{width: 'fit-content'}}>
+              <li className='Projects'><h3 className='lih3'>Projects</h3>
+              {isProjectsVisible && (
+                <ul className='ulProjects' onMouseEnter={() => setIsProjectsVisible(true)} 
+                onMouseLeave={() => setIsProjectsVisible(false)}>
+                  <li className='liProjects'onClick={University}>University projects</li> 
+                  <li className='liProjects2' onClick={Freelance}>Freelance project</li>
+                </ul>
+              )}
+              </li>
+            </div>
             <li><h3 className='lih3'><a href="/Antonio-Torralba-CV.pdf" download="Antonio-Torralba-CV.pdf">CV</a></h3></li>
+            <li><h3 className='lih3' onClick={Knowledge}>Knowledge</h3></li>
             <li><h3 className='lih3' onClick={Contact}>Contact</h3></li>
           </ul>
         </div>
       </div>
-      <h3 className='PopUp' onClick={toggleInfo}>
-        My Info {isInfoVisible ? <GoChevronRight /> : <GoChevronDown /> }
-      </h3>
-      {isInfoVisible && (
-        <div className='centerContainer'>
-          <div className='columnContainer'>
-              <h3 className='MyInfo'>
-                Hello! My name is Antonio Torralba, a passionate software developer from Rosario, Argentina. I'm looking forward to contributing my skills to innovative projects.
-              </h3>
-            <p>Background:</p>
-            <h3 className='Background'>
-            I have a Technical Degree in Programming at the National technological University (UTN). I'm only 20 years old and have already gained valuable experience and insight into the world of software development. 
-            </h3>
-          </div>
-        </div>
-      )}
     </>
   );
 }
