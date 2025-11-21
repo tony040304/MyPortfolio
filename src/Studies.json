@@ -1,0 +1,96 @@
+{
+  "es": {
+    "studies": [
+      {
+        "title": "Tecnicatura Universitaria en Programación",
+        "institution": "UTN",
+        "year": "2022 - 2024",
+        "top": 20,
+        "startX": "400%",
+        "desc": "Formación orientada al desarrollo de software, desarrollo web, algoritmos, bases de datos, testing y arquitectura de aplicaciones."
+      },
+      {
+        "title": "Data Analytics",
+        "institution": "Google",
+        "year": "2025 - 2025",
+        "top": 50,
+        "startX": "800%",
+        "desc": "Certificación enfocada en análisis de datos, manejo de datasets, SQL, R, Markdown, visualización y toma de decisiones basada en datos."
+      }
+    ],
+    "experience": [
+      {
+        "title": "Desarrollador Web y software Freelance",
+        "institution": "Optica del siglo, Estudio MMep",
+        "year": "2024 - 2025",
+        "top": 25,
+        "startX": "600%",
+        "desc": "Desarrollo y mantenimiento de sitios web utilizando HTML, CSS, JavaScript y React. Creación de aplicaciones personalizadas para clientes según sus necesidades."
+      },
+      {
+        "title": "Profesor de 'Metodologías de sistemas II'",
+        "institution": "UTN",
+        "year": "2025",
+        "top": 80,
+        "startX": "1000%",
+        "desc": "La materia profundiza en el análisis, diseño y documentación de sistemas de información mediante el uso de UML y buenas prácticas de ingeniería de software. Se trabajan diagramas de comportamiento y estructura (casos de uso, secuencia, actividad, clases, componentes y despliegue), la trazabilidad entre modelos y la coherencia del diseño. Además, se incorporan patrones de diseño creacionales, estructurales y de comportamiento, principios SOLID y GRASP, refactorización, TDD y pruebas unitarias. El objetivo es que los estudiantes adquieran la capacidad de modelar, diseñar y validar soluciones de software robustas, mantenibles y alineadas con los requisitos del negocio."
+      },
+      {
+        "title": "Profesor de 'Gestión de desarrollo de software'",
+        "institution": "UTN",
+        "year": "2025",
+        "top": 100,
+        "startX": "1250%",
+        "z": "z-10",
+        "desc": "La asignatura aborda los principios, prácticas y metodologías necesarias para planificar, organizar y dirigir proyectos de software. Incluye el estudio de distintos modelos de proceso (tradicionales y ágiles), técnicas de estimación de esfuerzo, gestión de riesgos, elaboración de planes de proyecto, seguimiento y control del avance, aseguramiento de la calidad y uso de métricas. Su propósito es brindar a los estudiantes las competencias para gestionar de manera efectiva el ciclo de vida completo de un proyecto de software."
+      }
+    ]
+  },
+  "en": {
+    "studies": [
+      {
+        "title": "University Technician in Programming",
+        "institution": "UTN",
+        "year": "2022 - 2024",
+        "top": 20,
+        "startX": "400%",
+        "desc": "Training focused on software development, web development, algorithms, databases, testing, and application architecture."
+      },
+      {
+        "title": "Data Analytics",
+        "institution": "Google",
+        "year": "2025 - 2025",
+        "top": 50,
+        "startX": "800%",
+        "desc": "Certification focused on data analysis, dataset management, SQL, R, Markdown, data visualization, and data-driven decision making."
+      }
+    ],
+    "experience": [
+      {
+        "title": "Freelance Web and Software Developer",
+        "institution": "Optica del Siglo, Estudio MMep",
+        "year": "2024 - 2025",
+        "top": 25,
+        "startX": "600%",
+        "desc": "Development and maintenance of websites using HTML, CSS, JavaScript, and React. Creation of custom applications tailored to client needs."
+      },
+      {
+        "title": "Instructor of 'Systems Methodologies II'",
+        "institution": "UTN",
+        "year": "2025",
+        "top": 80,
+        "startX": "1000%",
+        "desc": "This course focuses on the analysis, design, and documentation of information systems using UML and software engineering best practices. It covers behavioral and structural diagrams (use cases, sequence, activity, class, component, and deployment diagrams), model traceability, and design consistency. It also incorporates creational, structural, and behavioral design patterns, SOLID and GRASP principles, refactoring, TDD, and unit testing. The objective is to enable students to model, design, and validate robust, maintainable software solutions aligned with business requirements."
+      },
+      {
+        "title": "Instructor of 'Software Development Management'",
+        "institution": "UTN",
+        "year": "2025",
+        "top": 100,
+        "startX": "1250%",
+        "z": "z-10",
+        "desc": "This course addresses the principles, practices, and methodologies required to plan, organize, and manage software projects. It includes the study of various process models (traditional and agile), effort estimation techniques, risk management, project planning, progress monitoring and control, quality assurance, and the use of metrics. Its purpose is to equip students with the skills needed to effectively manage the full software project lifecycle."
+      }
+    ]
+  }
+}

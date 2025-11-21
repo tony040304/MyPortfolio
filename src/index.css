@@ -1,16 +1,5 @@
-@import url('./Style/Var.css');
+@import "tailwindcss";
 
-body {
-  margin: 0;
-  background-color: black;
-  color: var(--text-primary);
+@theme {
+  --color-neon: #d2ff00;
 }
-
-h1, h3, p, li, span, .icon{
-  color: var(--text-primary) !important;
-}
-
-label {
-  color: var(--text-primary);
-}
-

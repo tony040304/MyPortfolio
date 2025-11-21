@@ -1,72 +1,35 @@
-import React, {useState} from 'react';
-import '../Style/Welcome.css'
-import { DiAtom } from "react-icons/di";
-import { useNavigate } from 'react-router-dom';
-import NavBar from './NavBar';
-
+import React from "react";
+import Section from "./Section";
+import { Link } from "react-scroll";
+import { useLanguage } from "../Hook/LanguageHook";
+import setScroll from "../Hook/setScroll";
 
 const Welcome = () => {
-  const navigate = useNavigate('')
-  const [isProjectsVisible, setIsProjectsVisible] = useState(false);
-
-  const handleMouseLeave = () => {
-    setTimeout(() => {
-      setIsProjectsVisible(false);
-    }, 200);
-  };
-
-  const handleClic = () => {
-    setIsProjectsVisible(!isProjectsVisible)
-  };
-
-  const Freelance =()=>{
-    navigate('/freelance')
-  }
-  const University =()=>{
-    navigate('/university')
-  }
-  const Knowledge =()=>{
-    navigate('/knowledge')
-  }
-
-  const Contact =()=>{
-    navigate('/contact')
-  }
+  const { lang } = useLanguage();
+  const { handleScrollTo } = setScroll();
 
   return (
-    <>
-      <div className='Welcome'>
-        <div className='divNav'>
-          <NavBar/>
+    <Section
+      id="welcome"
+      title={
+        lang === "es" ? "Bienvenido a mi portafolio" : "Welcome to my portfolio"
+      }
+      bg="bg-white justify-center min-h-screen"
+    >
+      <button className="px-6 py-3 bg-neon text-zinc-900 font-semibold rounded-xl transition delay-150 duration-300 ease-in-out shadow-zinc-600/50 shadow-sm hover:shadow-zinc-600/50 hover:-translate-y-1 hover:scale-110 hover:bg-zinc-900 hover:text-neon cursor-pointer">
+        <div className="block md:hidden">
+          <Link to="" onClick={() => handleScrollTo(400)} smooth duration={600}>
+            {lang === "es" ? "Sobre mi" : "About me"}
+          </Link>
         </div>
-        <div className='WelcomeCard'>
-          <div className='nameAndSwitch'>
-            <h1>Antonio Torralba</h1>
-          </div>
-          <h3 className='fullStack'>Full-stack programmer</h3>
+        <div className="hidden md:block">
+          <Link to="" onClick={() => handleScrollTo(540)} smooth duration={600}>
+            {lang === "es" ? "Sobre mi" : "About me"}
+          </Link>
         </div>
-        <div className='Data'>
-          <ul>
-            <p><DiAtom/></p>
-            <div onMouseEnter={()=>setIsProjectsVisible(!isProjectsVisible)} onMouseLeave={()=>handleMouseLeave} onClick={handleClic} style={{width: 'fit-content'}}>
-              <li className='Projects'><h3 className='lih3'>Projects</h3>
-              {isProjectsVisible && (
-                <ul className='ulProjects' onMouseEnter={() => setIsProjectsVisible(true)} 
-                onMouseLeave={() => setIsProjectsVisible(false)}>
-                  <li className='liProjects'onClick={University}>University projects</li> 
-                  <li className='liProjects2' onClick={Freelance}>Freelance project</li>
-                </ul>
-              )}
-              </li>
-            </div>
-            <li><h3 className='lih3'><a href="/Antonio-Torralba-CV.pdf" download="Antonio-Torralba-CV.pdf">CV</a></h3></li>
-            <li><h3 className='lih3' onClick={Knowledge}>Knowledge</h3></li>
-            <li><h3 className='lih3' onClick={Contact}>Contact</h3></li>
-          </ul>
-        </div>
-      </div>
-    </>
+      </button>
+    </Section>
   );
-}
+};
 
 export default Welcome;
