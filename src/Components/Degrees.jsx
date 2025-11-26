@@ -29,11 +29,12 @@ const Degrees = () => {
   );
 
   return (
-    <Section title={lang === "es" ? "Estudios y Experiencia" : "Studies and Experience"} bg="bg-white" textColor="text-zinc-900">
+    <Section id='degrees' title={lang === "es" ? "Estudios y Experiencia" : "Studies and Experience"} bg="bg-white" textColor="text-zinc-900">
       <div ref={containerRef} className="h-[180vh] relative z-0">
         {allItems.map((item, index) => (
           <motion.div
             key={index}
+            transition={{ type: 'spring', stiffness: 80 }}
             style={{ top: `${item.top}vh`,x: xImage1(item.startX) }}
             className={`w-96 object-cover absolute left-1/2 -translate-x-5/6 ${item.z} hover:bg-zinc-900 hover:text-neon border rounded-2xl p-5 h-fit shadow-md hover:shadow-lg transition-all shadow-neon/50`}
           >

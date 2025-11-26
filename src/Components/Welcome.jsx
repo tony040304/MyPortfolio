@@ -14,7 +14,7 @@ const Welcome = () => {
       title={
         lang === "es" ? "Bienvenido a mi portafolio" : "Welcome to my portfolio"
       }
-      bg="bg-white justify-center min-h-screen"
+      bg="text-gray-300 justify-center min-h-screen"
     >
       <button className="px-6 py-3 bg-neon text-zinc-900 font-semibold rounded-xl transition delay-150 duration-300 ease-in-out shadow-zinc-600/50 shadow-sm hover:shadow-zinc-600/50 hover:-translate-y-1 hover:scale-110 hover:bg-zinc-900 hover:text-neon cursor-pointer">
         <div className="block md:hidden">

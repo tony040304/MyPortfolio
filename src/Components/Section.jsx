@@ -20,7 +20,7 @@ const Section = React.forwardRef(
         className={`${bg} ${size} w-full flex flex-col items-center text-center px-6 py-24`}
       >
         <motion.h1
-          className={`md:text-5xl font-bold font-serif mb-6 w-screen text-3xl ${textColor}`}
+          className={`md:text-5xl font-bold font-serif mb-6 w-screen text-3xl ${textColor} text-wrap`}
           initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}

@@ -39,7 +39,7 @@
         "title": "Profesor de 'Gestión de desarrollo de software'",
         "institution": "UTN",
         "year": "2025",
-        "top": 100,
+        "top": 80,
         "startX": "1250%",
         "z": "z-10",
         "desc": "La asignatura aborda los principios, prácticas y metodologías necesarias para planificar, organizar y dirigir proyectos de software. Incluye el estudio de distintos modelos de proceso (tradicionales y ágiles), técnicas de estimación de esfuerzo, gestión de riesgos, elaboración de planes de proyecto, seguimiento y control del avance, aseguramiento de la calidad y uso de métricas. Su propósito es brindar a los estudiantes las competencias para gestionar de manera efectiva el ciclo de vida completo de un proyecto de software."
@@ -86,7 +86,7 @@
         "title": "Instructor of 'Software Development Management'",
         "institution": "UTN",
         "year": "2025",
-        "top": 100,
+        "top": 80,
         "startX": "1250%",
         "z": "z-10",
         "desc": "This course addresses the principles, practices, and methodologies required to plan, organize, and manage software projects. It includes the study of various process models (traditional and agile), effort estimation techniques, risk management, project planning, progress monitoring and control, quality assurance, and the use of metrics. Its purpose is to equip students with the skills needed to effectively manage the full software project lifecycle."

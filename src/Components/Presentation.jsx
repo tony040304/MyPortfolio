@@ -46,8 +46,8 @@ const Presentation = () => {
           viewport={{ once: true }}
         >
           {lang === "es"
-            ? "Hola soy Antonio!! Desarrollador Full Stack con una sólida formación en desarrollo web y de software. Experto en tecnologías de front-end y back-end como React, C#, .NET y SQL Server. Destacado por la resolución de problemas, trabajo en equipo y desempeño bajo presión. Experiencia en el desarrollo de aplicaciones escalables y soluciones a medida para clientes."
-            : "Hello, I am Antonio!! Full Stack Developer with a solid background in web and software development. Expert in front-end and back-end technologies such as React, C#, .NET, and SQL Server. Known for problem-solving skills, teamwork, and performing well under pressure. Experienced in developing scalable applications and custom solutions for clients."}
+            ? "Hola, soy Antonio. Desarrollador Full Stack y profesor de Gestión de Desarrollo de Software y Metodología de Sistemas. Cuento con una sólida formación en desarrollo web y de software, trabajando con React, C#, .NET y SQL Server. Me destaco por la resolución de problemas, el trabajo en equipo y la capacidad de rendir bajo presión. Tengo experiencia construyendo aplicaciones escalables y soluciones a medida para distintos clientes."
+            : "Hello, I am Antonio. Full Stack Developer and instructor of Software Development Management and Systems Methodology. I have a solid background in web and software development, working with React, C#, .NET, and SQL Server. I am known for problem-solving, teamwork, and performing well under pressure. I have experience building scalable applications and custom solutions for a variety of clients."}
         </motion.p>
       </div>
       <div className="flex flex-row items-center justify-center mt-8 gap-4">
