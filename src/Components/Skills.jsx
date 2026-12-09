@@ -16,7 +16,7 @@ const Skills = () => {
         initial={{ opacity: 0, x: 150 }}
         whileInView={{ opacity: 1, x: 0 }}
         viewport={{ once: true }}
-        transition={{ duration: 2 }}
+        transition={{ duration: 0.65, ease: "easeOut" }}
       >
         <div className="flex flex-col md:flex-row justify-center items-center gap-8">
           <div className="flex bg-zinc-900 w-fit gap-3 py-4 px-6 rounded-2xl border-2 border-neon flex-col items-center">

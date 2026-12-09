@@ -1,29 +1,50 @@
 import { Link } from "react-scroll";
-import { motion, useScroll, useTransform } from "framer-motion";
-import { useEffect, useState } from "react";
+import {
+  motion,
+  useMotionValueEvent,
+  useScroll,
+  useSpring,
+} from "framer-motion";
+import { useRef, useState } from "react";
 import NavBarAnimation from "./NavBarAnimation";
 import LanguageSwitch from "./LanguageSwitch";
 import { useLanguage } from "../../Hook/LanguageHook";
 import setScroll from "../../Hook/setScroll";
 
+const getScrollSection = (scrollY) => {
+  if (scrollY <= 399) return 0;
+  if (scrollY <= 999) return 1;
+  if (scrollY <= 1899) return 2;
+  if (scrollY <= 2435) return 3;
+  return 4;
+};
+
 export default function NavBar() {
-  const [active, setActive] = useState("welcome");
-  const [scrollY, setScrollY] = useState(0);
+  const [scrollSection, setScrollSection] = useState(() =>
+    getScrollSection(window.scrollY)
+  );
+  const scrollSectionRef = useRef(scrollSection);
   const { lang } = useLanguage();
   const { handleScrollTo } = setScroll();
+  const { scrollY, scrollYProgress } = useScroll();
+  const smoothScrollProgress = useSpring(scrollYProgress, {
+    stiffness: 180,
+    damping: 32,
+    restDelta: 0.001,
+  });
 
-  useEffect(() => {
-    const handleScroll = () => setScrollY(window.scrollY);
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
-
-  const { scrollYProgress } = useScroll();
+  useMotionValueEvent(scrollY, "change", (latest) => {
+    const nextSection = getScrollSection(latest);
+    if (scrollSectionRef.current !== nextSection) {
+      scrollSectionRef.current = nextSection;
+      setScrollSection(nextSection);
+    }
+  });
 
   return (
     <nav className="fixed top-0 left-0 w-full bg-zinc-900/80 backdrop-blur-md text-white z-50 p-6 flex gap-4 md:gap-6 justify-center font-semibold text-sm xl:text-base">
       <motion.div
-        style={{ scaleX: scrollYProgress }}
+        style={{ scaleX: smoothScrollProgress }}
         className="fixed top-0 left-0 w-full bg-neon  border-2 border-neon rounded-4xl"
       />
       <Link
@@ -31,12 +52,9 @@ export default function NavBar() {
         smooth
         duration={600}
         className="cursor-pointer"
-        onClick={() => {
-          setActive("welcome");
-          handleScrollTo(0);
-        }}
+        onClick={() => handleScrollTo(0)}
       >
-        {scrollY <= 399 ? (
+        {scrollSection === 0 ? (
           <NavBarAnimation title={lang === "es" ? "Inicio" : "Home"} />
         ) : (
           <span>{lang === "es" ? "Inicio" : "Home"}</span>
@@ -47,12 +65,9 @@ export default function NavBar() {
         smooth
         duration={600}
         className="cursor-pointer text-nowrap"
-        onClick={() => {
-          setActive("presentation");
-          handleScrollTo(542);
-        }}
+        onClick={() => handleScrollTo(542)}
       >
-        {scrollY <= 999 && scrollY >= 400 ? (
+        {scrollSection === 1 ? (
           <NavBarAnimation title={lang === "es" ? "Sobre mi" : "About me"} />
         ) : (
           <span>{lang === "es" ? "Sobre mi" : "About me"}</span>
@@ -63,9 +78,8 @@ export default function NavBar() {
         smooth
         duration={600}
         className="cursor-pointer"
-        onClick={() => setActive("skills")}
       >
-        {scrollY >= 1000 && scrollY <= 1899 ? (
+        {scrollSection === 2 ? (
           <NavBarAnimation title={lang === "es" ? "Habilidades" : "Skills"} />
         ) : (
           <span>{lang === "es" ? "Habilidades" : "Skills"}</span>
@@ -76,9 +90,8 @@ export default function NavBar() {
         smooth
         duration={600}
         className="cursor-pointer"
-        onClick={() => setActive("Project")}
       >
-        {scrollY >= 1900 && scrollY <= 2435 ? (
+        {scrollSection === 3 ? (
           <NavBarAnimation title={lang === "es" ? "Proyectos" : "Projects"} />
         ) : (
           <span>{lang === "es" ? "Proyectos" : "Projects"}</span>
@@ -89,9 +102,8 @@ export default function NavBar() {
         smooth
         duration={600}
         className="cursor-pointer"
-        onClick={() => setActive("degrees")}
       >
-        {scrollY >= 2436 ? (
+        {scrollSection === 4 ? (
           <NavBarAnimation title={lang === "es" ? "Formación" : "Degrees"} />
         ) : (
           <span>{lang === "es" ? "Formación" : "Degrees"}</span>

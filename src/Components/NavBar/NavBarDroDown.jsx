@@ -1,26 +1,37 @@
-import React, { useState, useEffect } from "react";
-import { motion, useScroll } from "framer-motion";
+import { useRef, useState } from "react";
+import { motion, useMotionValueEvent, useScroll } from "framer-motion";
 import { Link } from "react-scroll";
 import NavBarAnimation from "./NavBarAnimation";
 import { useLanguage } from "../../Hook/LanguageHook";
 import setScroll from "../../Hook/setScroll";
 
+const getScrollSection = (scrollY) => {
+  if (scrollY <= 399) return 0;
+  if (scrollY <= 700) return 1;
+  if (scrollY <= 1700) return 2;
+  if (scrollY <= 3500) return 3;
+  return 4;
+};
+
 const NavBarDroDown = () => {
-  const [scrollY, setScrollY] = useState(0);
+  const [scrollSection, setScrollSection] = useState(() =>
+    getScrollSection(window.scrollY)
+  );
+  const scrollSectionRef = useRef(scrollSection);
   const { lang } = useLanguage();
   const { handleScrollTo } = setScroll();
+  const { scrollY } = useScroll();
 
-  useEffect(() => {
-    const handleScroll = () => setScrollY(window.scrollY);
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
-
-  const { scrollYProgress } = useScroll();
+  useMotionValueEvent(scrollY, "change", (latest) => {
+    const nextSection = getScrollSection(latest);
+    if (scrollSectionRef.current !== nextSection) {
+      scrollSectionRef.current = nextSection;
+      setScrollSection(nextSection);
+    }
+  });
 
   return (
     <motion.div
-      key={open ? "open" : "closed"}
       initial={{ opacity: 0, y: 0, x: -25 }}
       animate={{ opacity: 1, y: 0, x: 0 }}
       exit={{ x: -25, y: -25, opacity: 0 }}
@@ -34,7 +45,7 @@ const NavBarDroDown = () => {
         duration={600}
         className="cursor-pointer text-xl font-bold p-2 pl-4"
       >
-        {scrollY <= 399 ? (
+        {scrollSection === 0 ? (
           <NavBarAnimation
             title={lang === "es" ? "INICIO" : "HOME"}
             rounded="rounded-xl"
@@ -50,7 +61,7 @@ const NavBarDroDown = () => {
         duration={600}
         className="cursor-pointer text-xl font-bold p-2 pl-4"
       >
-        {scrollY >= 400 && scrollY <= 700 ? (
+        {scrollSection === 1 ? (
           <NavBarAnimation
             title={lang === "es" ? "SOBRE MI" : "ABOUT ME"}
             rounded="rounded-xl"
@@ -65,7 +76,7 @@ const NavBarDroDown = () => {
         duration={600}
         className="cursor-pointer text-xl font-bold p-2 pl-4"
       >
-        {scrollY >= 701 && scrollY <= 1700 ? (
+        {scrollSection === 2 ? (
           <NavBarAnimation
             title={lang === "es" ? "HABILIDADES" : "SKILLS"}
             rounded="rounded-xl"
@@ -80,7 +91,7 @@ const NavBarDroDown = () => {
         duration={600}
         className="cursor-pointer text-xl font-bold p-2 pl-4"
       >
-        {scrollY >= 1700 && scrollY <= 3500 ? (
+        {scrollSection === 3 ? (
           <NavBarAnimation
             title={lang === "es" ? "PROEYECTOS" : "PROJECTS"}
             rounded="rounded-xl"
@@ -95,7 +106,7 @@ const NavBarDroDown = () => {
         duration={600}
         className="cursor-pointer text-xl font-bold p-2 pl-4"
       >
-        {scrollY >= 3500 ? (
+        {scrollSection === 4 ? (
           <NavBarAnimation
             title={lang === "es" ? "FORMACION" : "DEGREES"}
             rounded="rounded-xl"

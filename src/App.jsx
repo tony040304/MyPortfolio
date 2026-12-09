@@ -10,7 +10,7 @@ import OverlapSections from "./OverlapSections";
 function App() {
   return (
     <LanguageHook>
-      <div className="w-full overflow-x-hidden">
+      <div className="w-full overflow-x-clip">
         <div className="hidden md:block">
           <NavBar />
         </div>

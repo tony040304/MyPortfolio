@@ -1,5 +1,5 @@
 import React, { useRef } from "react";
-import { motion, useScroll, useTransform } from "framer-motion";
+import { motion, useScroll, useSpring, useTransform } from "framer-motion";
 import ButtonProject from "./ButtonProject";
 
 const ProjectBoxSmallScreen = ({ setOpen, image, nameImg }) => {
@@ -11,14 +11,19 @@ const ProjectBoxSmallScreen = ({ setOpen, image, nameImg }) => {
     target: containerRef,
     offset: ["start end", "end start"],
   });
+  const smoothScrollProgress = useSpring(scrollYProgress, {
+    stiffness: 180,
+    damping: 32,
+    restDelta: 0.001,
+  });
 
   // Imagen entra desde la izquierda y sale por la derecha
-  const xImage1 = useTransform(scrollYProgress, [0, 1], ["100%", "-100%"]);
+  const xImage1 = useTransform(smoothScrollProgress, [0, 1], ["100%", "-100%"]);
 
   // Imagen entra desde la derecha y sale por la izquierda
-  const xImage2 = useTransform(scrollYProgress, [0, 1], ["200%", "-100%"]);
+  const xImage2 = useTransform(smoothScrollProgress, [0, 1], ["200%", "-100%"]);
 
-  const xImage3 = useTransform(scrollYProgress, [0, 1], ["300%", "-100%"]);
+  const xImage3 = useTransform(smoothScrollProgress, [0, 1], ["300%", "-100%"]);
   return (
     <div>
       <div ref={containerRef} className="h-[200vh] relative z-0">

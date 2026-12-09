@@ -42,7 +42,7 @@ const Presentation = () => {
           className="text-base max-w-3xl text-gray-300"
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
-          transition={{ delay: 0.5, duration: 0.8 }}
+          transition={{ delay: 0.1, duration: 0.55, ease: "easeOut" }}
           viewport={{ once: true }}
         >
           {lang === "es"

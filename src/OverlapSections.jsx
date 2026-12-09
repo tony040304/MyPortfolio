@@ -1,5 +1,5 @@
 import React, { useRef } from "react";
-import { motion, useScroll, useTransform } from "framer-motion";
+import { motion, useScroll, useSpring, useTransform } from "framer-motion";
 import Welcome from "./Components/Welcome";
 import Presentation from "./Components/Presentation";
 
@@ -12,11 +12,16 @@ export default function OverlapSections() {
     // offsets que funcionan bien para este caso
     offset: ["start end", "end start"],
   });
+  const smoothScrollProgress = useSpring(scrollYProgress, {
+    stiffness: 180,
+    damping: 32,
+    restDelta: 0.001,
+  });
 
   // B baja/ sube desde 100% -> 0% mientras scrolleás la primera mitad
-  const y = useTransform(scrollYProgress, [0, 1], ["175%", "0%"]);
+  const y = useTransform(smoothScrollProgress, [0, 1], ["175%", "0%"]);
   // fade: empieza transparente y se vuelve opaco
-  const opacity = useTransform(scrollYProgress, [0.2, 0.4], [0, 1]);
+  const opacity = useTransform(smoothScrollProgress, [0.2, 0.4], [0, 1]);
 
   return (
     <div ref={containerRef} className="relative h-[130vh]">
